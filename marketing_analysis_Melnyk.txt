@@ -1,0 +1,21 @@
+# Автор: Мельник Ілона, УМ-з31
+# Опис: розрахунок показників ефективності
+# рекламної кампанії CTR, CR, CPC, CPA та ROAS.
+
+impressions <- 10000
+clicks <- 500
+purchases <- 50
+cost <- 5000
+revenue <- 20000
+
+CTR <- clicks / impressions * 100
+CR <- purchases / clicks * 100
+CPC <- cost / clicks
+CPA <- cost / purchases
+ROAS <- revenue / cost
+
+print(CTR)
+print(CR)
+print(CPC)
+print(CPA)
+print(ROAS)
